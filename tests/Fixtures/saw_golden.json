@@ -1,0 +1,2185 @@
+{
+  "bobot": {
+    "c1": 0.25,
+    "c2": 0.35,
+    "c3": 0.4
+  },
+  "input": {
+    "penilaian": [
+      {
+        "npm": "B001",
+        "nama": "Batas 1",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 5,
+        "ipk": 4.0,
+        "persentase_kehadiran": 1.0,
+        "keaktifan_organisasi": 5.0
+      },
+      {
+        "npm": "B002",
+        "nama": "Batas 2",
+        "semester": 3,
+        "jabatan_struktur": 3,
+        "keterlibatan_program_kerja": 3,
+        "penilaian_kinerja": 3,
+        "keikutsertaan_lomba": 3,
+        "ipk": 3.99,
+        "persentase_kehadiran": 0.99,
+        "keaktifan_organisasi": 3.0
+      },
+      {
+        "npm": "B003",
+        "nama": "Batas 3",
+        "semester": 3,
+        "jabatan_struktur": 2,
+        "keterlibatan_program_kerja": 2,
+        "penilaian_kinerja": 2,
+        "keikutsertaan_lomba": 2,
+        "ipk": 2.75,
+        "persentase_kehadiran": 0.85,
+        "keaktifan_organisasi": 2.0
+      },
+      {
+        "npm": "B004",
+        "nama": "Batas 4",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 1,
+        "penilaian_kinerja": 1,
+        "keikutsertaan_lomba": 1,
+        "ipk": 2.74,
+        "persentase_kehadiran": 0.84,
+        "keaktifan_organisasi": 1.0
+      },
+      {
+        "npm": "B005",
+        "nama": "Batas 5",
+        "semester": 3,
+        "jabatan_struktur": 0,
+        "keterlibatan_program_kerja": 0,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 0,
+        "ipk": 2.0,
+        "persentase_kehadiran": 0.75,
+        "keaktifan_organisasi": 0.0
+      },
+      {
+        "npm": "B006",
+        "nama": "Batas 6",
+        "semester": 3,
+        "jabatan_struktur": 4,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 4,
+        "keikutsertaan_lomba": 4,
+        "ipk": 1.99,
+        "persentase_kehadiran": 0.74,
+        "keaktifan_organisasi": 4.0
+      },
+      {
+        "npm": "B007",
+        "nama": "Batas 7",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 3,
+        "penilaian_kinerja": 1,
+        "keikutsertaan_lomba": 0,
+        "ipk": 1.0,
+        "persentase_kehadiran": 0.6,
+        "keaktifan_organisasi": 2.5
+      },
+      {
+        "npm": "B008",
+        "nama": "Batas 8",
+        "semester": 3,
+        "jabatan_struktur": 0,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 5,
+        "ipk": 0.99,
+        "persentase_kehadiran": 0.59,
+        "keaktifan_organisasi": 4.0
+      },
+      {
+        "npm": "B009",
+        "nama": "Batas 9",
+        "semester": 3,
+        "jabatan_struktur": 2,
+        "keterlibatan_program_kerja": 3,
+        "penilaian_kinerja": 4,
+        "keikutsertaan_lomba": 5,
+        "ipk": 0.0,
+        "persentase_kehadiran": 0.0,
+        "keaktifan_organisasi": 3.35
+      },
+      {
+        "npm": "D001",
+        "nama": "Kembar A",
+        "semester": 3,
+        "jabatan_struktur": 3,
+        "keterlibatan_program_kerja": 3,
+        "penilaian_kinerja": 3,
+        "keikutsertaan_lomba": 3,
+        "ipk": 3.2,
+        "persentase_kehadiran": 0.9,
+        "keaktifan_organisasi": 3.0
+      },
+      {
+        "npm": "D002",
+        "nama": "Kembar B",
+        "semester": 3,
+        "jabatan_struktur": 3,
+        "keterlibatan_program_kerja": 3,
+        "penilaian_kinerja": 3,
+        "keikutsertaan_lomba": 3,
+        "ipk": 3.2,
+        "persentase_kehadiran": 0.9,
+        "keaktifan_organisasi": 3.0
+      },
+      {
+        "npm": "R001",
+        "nama": "Acak 1",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 0,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 5,
+        "ipk": 1.46,
+        "persentase_kehadiran": 0.54,
+        "keaktifan_organisasi": 2.0
+      },
+      {
+        "npm": "R002",
+        "nama": "Acak 2",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 5,
+        "ipk": 3.09,
+        "persentase_kehadiran": 0.74,
+        "keaktifan_organisasi": 3.45
+      },
+      {
+        "npm": "R003",
+        "nama": "Acak 3",
+        "semester": 3,
+        "jabatan_struktur": 0,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 3,
+        "keikutsertaan_lomba": 0,
+        "ipk": 0.6,
+        "persentase_kehadiran": 0.53,
+        "keaktifan_organisasi": 2.25
+      },
+      {
+        "npm": "R004",
+        "nama": "Acak 4",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 4,
+        "keikutsertaan_lomba": 0,
+        "ipk": 2.46,
+        "persentase_kehadiran": 0.85,
+        "keaktifan_organisasi": 2.6
+      },
+      {
+        "npm": "R005",
+        "nama": "Acak 5",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 4,
+        "keikutsertaan_lomba": 3,
+        "ipk": 1.27,
+        "persentase_kehadiran": 0.77,
+        "keaktifan_organisasi": 4.45
+      },
+      {
+        "npm": "R006",
+        "nama": "Acak 6",
+        "semester": 3,
+        "jabatan_struktur": 2,
+        "keterlibatan_program_kerja": 0,
+        "penilaian_kinerja": 1,
+        "keikutsertaan_lomba": 5,
+        "ipk": 1.98,
+        "persentase_kehadiran": 0.57,
+        "keaktifan_organisasi": 1.55
+      },
+      {
+        "npm": "R007",
+        "nama": "Acak 7",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 1,
+        "penilaian_kinerja": 2,
+        "keikutsertaan_lomba": 0,
+        "ipk": 0.82,
+        "persentase_kehadiran": 0.46,
+        "keaktifan_organisasi": 0.95
+      },
+      {
+        "npm": "R008",
+        "nama": "Acak 8",
+        "semester": 3,
+        "jabatan_struktur": 2,
+        "keterlibatan_program_kerja": 2,
+        "penilaian_kinerja": 4,
+        "keikutsertaan_lomba": 2,
+        "ipk": 3.32,
+        "persentase_kehadiran": 0.86,
+        "keaktifan_organisasi": 2.3
+      },
+      {
+        "npm": "R009",
+        "nama": "Acak 9",
+        "semester": 3,
+        "jabatan_struktur": 3,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 3,
+        "ipk": 0.78,
+        "persentase_kehadiran": 0.58,
+        "keaktifan_organisasi": 3.0
+      },
+      {
+        "npm": "R010",
+        "nama": "Acak 10",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 2,
+        "keikutsertaan_lomba": 4,
+        "ipk": 1.17,
+        "persentase_kehadiran": 0.44,
+        "keaktifan_organisasi": 3.9
+      },
+      {
+        "npm": "R011",
+        "nama": "Acak 11",
+        "semester": 3,
+        "jabatan_struktur": 0,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 1,
+        "keikutsertaan_lomba": 2,
+        "ipk": 3.95,
+        "persentase_kehadiran": 0.94,
+        "keaktifan_organisasi": 2.8
+      },
+      {
+        "npm": "R012",
+        "nama": "Acak 12",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 0,
+        "penilaian_kinerja": 3,
+        "keikutsertaan_lomba": 2,
+        "ipk": 2.09,
+        "persentase_kehadiran": 0.93,
+        "keaktifan_organisasi": 1.05
+      },
+      {
+        "npm": "R013",
+        "nama": "Acak 13",
+        "semester": 3,
+        "jabatan_struktur": 2,
+        "keterlibatan_program_kerja": 1,
+        "penilaian_kinerja": 2,
+        "keikutsertaan_lomba": 2,
+        "ipk": 1.23,
+        "persentase_kehadiran": 0.57,
+        "keaktifan_organisasi": 1.55
+      },
+      {
+        "npm": "R014",
+        "nama": "Acak 14",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 0,
+        "ipk": 2.63,
+        "persentase_kehadiran": 0.5,
+        "keaktifan_organisasi": 4.0
+      },
+      {
+        "npm": "R015",
+        "nama": "Acak 15",
+        "semester": 3,
+        "jabatan_struktur": 4,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 1,
+        "keikutsertaan_lomba": 1,
+        "ipk": 2.12,
+        "persentase_kehadiran": 0.57,
+        "keaktifan_organisasi": 3.4
+      },
+      {
+        "npm": "R016",
+        "nama": "Acak 16",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 4,
+        "keikutsertaan_lomba": 1,
+        "ipk": 2.9,
+        "persentase_kehadiran": 0.93,
+        "keaktifan_organisasi": 4.05
+      },
+      {
+        "npm": "R017",
+        "nama": "Acak 17",
+        "semester": 3,
+        "jabatan_struktur": 0,
+        "keterlibatan_program_kerja": 1,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 2,
+        "ipk": 1.9,
+        "persentase_kehadiran": 0.44,
+        "keaktifan_organisasi": 0.85
+      },
+      {
+        "npm": "R018",
+        "nama": "Acak 18",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 2,
+        "ipk": 1.24,
+        "persentase_kehadiran": 0.71,
+        "keaktifan_organisasi": 3.15
+      },
+      {
+        "npm": "R019",
+        "nama": "Acak 19",
+        "semester": 3,
+        "jabatan_struktur": 3,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 3,
+        "keikutsertaan_lomba": 1,
+        "ipk": 1.43,
+        "persentase_kehadiran": 0.55,
+        "keaktifan_organisasi": 3.5
+      },
+      {
+        "npm": "R020",
+        "nama": "Acak 20",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 4,
+        "keikutsertaan_lomba": 2,
+        "ipk": 3.11,
+        "persentase_kehadiran": 0.67,
+        "keaktifan_organisasi": 3.8
+      },
+      {
+        "npm": "R021",
+        "nama": "Acak 21",
+        "semester": 3,
+        "jabatan_struktur": 4,
+        "keterlibatan_program_kerja": 3,
+        "penilaian_kinerja": 2,
+        "keikutsertaan_lomba": 1,
+        "ipk": 3.99,
+        "persentase_kehadiran": 0.48,
+        "keaktifan_organisasi": 2.65
+      },
+      {
+        "npm": "R022",
+        "nama": "Acak 22",
+        "semester": 3,
+        "jabatan_struktur": 4,
+        "keterlibatan_program_kerja": 3,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 0,
+        "ipk": 3.51,
+        "persentase_kehadiran": 0.49,
+        "keaktifan_organisasi": 2.15
+      },
+      {
+        "npm": "R023",
+        "nama": "Acak 23",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 1,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 3,
+        "ipk": 2.59,
+        "persentase_kehadiran": 0.64,
+        "keaktifan_organisasi": 2.8
+      },
+      {
+        "npm": "R024",
+        "nama": "Acak 24",
+        "semester": 3,
+        "jabatan_struktur": 3,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 3,
+        "keikutsertaan_lomba": 4,
+        "ipk": 1.38,
+        "persentase_kehadiran": 0.75,
+        "keaktifan_organisasi": 3.65
+      },
+      {
+        "npm": "R025",
+        "nama": "Acak 25",
+        "semester": 3,
+        "jabatan_struktur": 0,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 0,
+        "ipk": 2.89,
+        "persentase_kehadiran": 0.74,
+        "keaktifan_organisasi": 3.0
+      },
+      {
+        "npm": "R026",
+        "nama": "Acak 26",
+        "semester": 3,
+        "jabatan_struktur": 2,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 2,
+        "keikutsertaan_lomba": 0,
+        "ipk": 1.53,
+        "persentase_kehadiran": 0.5,
+        "keaktifan_organisasi": 2.95
+      },
+      {
+        "npm": "R027",
+        "nama": "Acak 27",
+        "semester": 3,
+        "jabatan_struktur": 3,
+        "keterlibatan_program_kerja": 0,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 5,
+        "ipk": 1.42,
+        "persentase_kehadiran": 0.72,
+        "keaktifan_organisasi": 2.35
+      },
+      {
+        "npm": "R028",
+        "nama": "Acak 28",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 5,
+        "ipk": 1.54,
+        "persentase_kehadiran": 0.8,
+        "keaktifan_organisasi": 3.0
+      },
+      {
+        "npm": "R029",
+        "nama": "Acak 29",
+        "semester": 3,
+        "jabatan_struktur": 4,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 1,
+        "keikutsertaan_lomba": 1,
+        "ipk": 1.81,
+        "persentase_kehadiran": 0.5,
+        "keaktifan_organisasi": 2.95
+      },
+      {
+        "npm": "R030",
+        "nama": "Acak 30",
+        "semester": 3,
+        "jabatan_struktur": 4,
+        "keterlibatan_program_kerja": 4,
+        "penilaian_kinerja": 0,
+        "keikutsertaan_lomba": 4,
+        "ipk": 1.63,
+        "persentase_kehadiran": 0.41,
+        "keaktifan_organisasi": 3.4
+      }
+    ],
+    "mahasiswa": [
+      {
+        "npm": "B001",
+        "email": "b001@example.test"
+      },
+      {
+        "npm": "B002",
+        "email": "b002@example.test"
+      },
+      {
+        "npm": "B003",
+        "email": "b003@example.test"
+      },
+      {
+        "npm": "B005",
+        "email": "b005@example.test"
+      },
+      {
+        "npm": "B006",
+        "email": "b006@example.test"
+      },
+      {
+        "npm": "B007",
+        "email": "b007@example.test"
+      },
+      {
+        "npm": "B008",
+        "email": "b008@example.test"
+      },
+      {
+        "npm": "B009",
+        "email": "b009@example.test"
+      },
+      {
+        "npm": "D001",
+        "email": "d001@example.test"
+      },
+      {
+        "npm": "R001",
+        "email": "r001@example.test"
+      },
+      {
+        "npm": "R002",
+        "email": "r002@example.test"
+      },
+      {
+        "npm": "R003",
+        "email": "r003@example.test"
+      },
+      {
+        "npm": "R004",
+        "email": "r004@example.test"
+      },
+      {
+        "npm": "R005",
+        "email": "r005@example.test"
+      },
+      {
+        "npm": "R006",
+        "email": "r006@example.test"
+      },
+      {
+        "npm": "R008",
+        "email": "r008@example.test"
+      },
+      {
+        "npm": "R009",
+        "email": "r009@example.test"
+      },
+      {
+        "npm": "R010",
+        "email": "r010@example.test"
+      },
+      {
+        "npm": "R011",
+        "email": "r011@example.test"
+      },
+      {
+        "npm": "R012",
+        "email": "r012@example.test"
+      },
+      {
+        "npm": "R013",
+        "email": "r013@example.test"
+      },
+      {
+        "npm": "R015",
+        "email": "r015@example.test"
+      },
+      {
+        "npm": "R016",
+        "email": "r016@example.test"
+      },
+      {
+        "npm": "R017",
+        "email": "r017@example.test"
+      },
+      {
+        "npm": "R018",
+        "email": "r018@example.test"
+      },
+      {
+        "npm": "R019",
+        "email": "r019@example.test"
+      },
+      {
+        "npm": "R020",
+        "email": "r020@example.test"
+      },
+      {
+        "npm": "R022",
+        "email": "r022@example.test"
+      },
+      {
+        "npm": "R023",
+        "email": "r023@example.test"
+      },
+      {
+        "npm": "R024",
+        "email": "r024@example.test"
+      },
+      {
+        "npm": "R025",
+        "email": "r025@example.test"
+      },
+      {
+        "npm": "R026",
+        "email": "r026@example.test"
+      },
+      {
+        "npm": "R027",
+        "email": "r027@example.test"
+      },
+      {
+        "npm": "R029",
+        "email": "r029@example.test"
+      },
+      {
+        "npm": "R030",
+        "email": "r030@example.test"
+      }
+    ]
+  },
+  "expected": {
+    "manual": {
+      "hasil": [
+        {
+          "npm": "B001",
+          "nama": "Batas 1",
+          "c1_normalized": 1.0,
+          "c2_normalized": 1.0,
+          "c3_normalized": 1.0,
+          "skor_akhir_saw": 1.0,
+          "skor_akhir_standar": 1.0,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 1,
+          "ranking_standar": 1
+        },
+        {
+          "npm": "B002",
+          "nama": "Batas 2",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 2,
+          "ranking_standar": 2
+        },
+        {
+          "npm": "D001",
+          "nama": "Kembar A",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 3,
+          "ranking_standar": 3
+        },
+        {
+          "npm": "D002",
+          "nama": "Kembar B",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 4,
+          "ranking_standar": 4
+        },
+        {
+          "npm": "R016",
+          "nama": "Acak 16",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 5,
+          "ranking_standar": 5
+        },
+        {
+          "npm": "B003",
+          "nama": "Batas 3",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.75,
+          "skor_akhir_standar": 0.75,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 6,
+          "ranking_standar": 6
+        },
+        {
+          "npm": "R008",
+          "nama": "Acak 8",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.75,
+          "skor_akhir_standar": 0.75,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 7,
+          "ranking_standar": 7
+        },
+        {
+          "npm": "R011",
+          "nama": "Acak 11",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.75,
+          "skor_akhir_standar": 0.75,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 8,
+          "ranking_standar": 8
+        },
+        {
+          "npm": "R004",
+          "nama": "Acak 4",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.68,
+          "skor_akhir_standar": 0.68,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 9,
+          "ranking_standar": 9
+        },
+        {
+          "npm": "R002",
+          "nama": "Acak 2",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.64,
+          "skor_akhir_standar": 0.64,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 10,
+          "ranking_standar": 10
+        },
+        {
+          "npm": "R020",
+          "nama": "Acak 20",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.64,
+          "skor_akhir_standar": 0.64,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 11,
+          "ranking_standar": 11
+        },
+        {
+          "npm": "R025",
+          "nama": "Acak 25",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.64,
+          "skor_akhir_standar": 0.64,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 12,
+          "ranking_standar": 12
+        },
+        {
+          "npm": "R012",
+          "nama": "Acak 12",
+          "c1_normalized": 0.4,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.63,
+          "skor_akhir_standar": 0.63,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 13,
+          "ranking_standar": 13
+        },
+        {
+          "npm": "R005",
+          "nama": "Acak 5",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 14,
+          "ranking_standar": 14
+        },
+        {
+          "npm": "R024",
+          "nama": "Acak 24",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 15,
+          "ranking_standar": 15
+        },
+        {
+          "npm": "R028",
+          "nama": "Acak 28",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 16,
+          "ranking_standar": 16
+        },
+        {
+          "npm": "B004",
+          "nama": "Batas 4",
+          "c1_normalized": 0.4,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.55,
+          "skor_akhir_standar": 0.55,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 17,
+          "ranking_standar": 17
+        },
+        {
+          "npm": "R023",
+          "nama": "Acak 23",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.52,
+          "skor_akhir_standar": 0.52,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 18,
+          "ranking_standar": 18
+        },
+        {
+          "npm": "R021",
+          "nama": "Acak 21",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.51,
+          "skor_akhir_standar": 0.51,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 19,
+          "ranking_standar": 19
+        },
+        {
+          "npm": "R022",
+          "nama": "Acak 22",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.51,
+          "skor_akhir_standar": 0.51,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 20,
+          "ranking_standar": 20
+        },
+        {
+          "npm": "B005",
+          "nama": "Batas 5",
+          "c1_normalized": 0.2,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.5,
+          "skor_akhir_standar": 0.5,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 21,
+          "ranking_standar": 21
+        },
+        {
+          "npm": "B006",
+          "nama": "Batas 6",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.5,
+          "skor_akhir_standar": 0.5,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 22,
+          "ranking_standar": 22
+        },
+        {
+          "npm": "R018",
+          "nama": "Acak 18",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.5,
+          "skor_akhir_standar": 0.5,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 23,
+          "ranking_standar": 23
+        },
+        {
+          "npm": "R014",
+          "nama": "Acak 14",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.49,
+          "skor_akhir_standar": 0.49,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 24,
+          "ranking_standar": 24
+        },
+        {
+          "npm": "R015",
+          "nama": "Acak 15",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.49,
+          "skor_akhir_standar": 0.49,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 25,
+          "ranking_standar": 25
+        },
+        {
+          "npm": "B007",
+          "nama": "Batas 7",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.45,
+          "skor_akhir_standar": 0.45,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 26,
+          "ranking_standar": 26
+        },
+        {
+          "npm": "R027",
+          "nama": "Acak 27",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.4,
+          "skor_akhir_saw": 0.45,
+          "skor_akhir_standar": 0.45,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 27,
+          "ranking_standar": 27
+        },
+        {
+          "npm": "R010",
+          "nama": "Acak 10",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.42,
+          "skor_akhir_standar": 0.42,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 28,
+          "ranking_standar": 28
+        },
+        {
+          "npm": "R019",
+          "nama": "Acak 19",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.42,
+          "skor_akhir_standar": 0.42,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 29,
+          "ranking_standar": 29
+        },
+        {
+          "npm": "R030",
+          "nama": "Acak 30",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.42,
+          "skor_akhir_standar": 0.42,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 30,
+          "ranking_standar": 30
+        },
+        {
+          "npm": "R001",
+          "nama": "Acak 1",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.37,
+          "skor_akhir_standar": 0.37,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 31,
+          "ranking_standar": 31
+        },
+        {
+          "npm": "R026",
+          "nama": "Acak 26",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.37,
+          "skor_akhir_standar": 0.37,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 32,
+          "ranking_standar": 32
+        },
+        {
+          "npm": "R029",
+          "nama": "Acak 29",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.37,
+          "skor_akhir_standar": 0.37,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 33,
+          "ranking_standar": 33
+        },
+        {
+          "npm": "B008",
+          "nama": "Batas 8",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.2,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.35,
+          "skor_akhir_standar": 0.35,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 34,
+          "ranking_standar": 34
+        },
+        {
+          "npm": "B009",
+          "nama": "Batas 9",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.2,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.35,
+          "skor_akhir_standar": 0.35,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 35,
+          "ranking_standar": 35
+        },
+        {
+          "npm": "R009",
+          "nama": "Acak 9",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.2,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.35,
+          "skor_akhir_standar": 0.35,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 36,
+          "ranking_standar": 36
+        },
+        {
+          "npm": "R006",
+          "nama": "Acak 6",
+          "c1_normalized": 0.4,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.32,
+          "skor_akhir_standar": 0.32,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 37,
+          "ranking_standar": 37
+        },
+        {
+          "npm": "R013",
+          "nama": "Acak 13",
+          "c1_normalized": 0.4,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.32,
+          "skor_akhir_standar": 0.32,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 38,
+          "ranking_standar": 38
+        },
+        {
+          "npm": "R003",
+          "nama": "Acak 3",
+          "c1_normalized": 0.6,
+          "c2_normalized": 0.2,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.3,
+          "skor_akhir_standar": 0.3,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 39,
+          "ranking_standar": 39
+        },
+        {
+          "npm": "R017",
+          "nama": "Acak 17",
+          "c1_normalized": 0.2,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.27,
+          "skor_akhir_standar": 0.27,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 40,
+          "ranking_standar": 40
+        },
+        {
+          "npm": "R007",
+          "nama": "Acak 7",
+          "c1_normalized": 0.2,
+          "c2_normalized": 0.2,
+          "c3_normalized": 0.2,
+          "skor_akhir_saw": 0.2,
+          "skor_akhir_standar": 0.2,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 41,
+          "ranking_standar": 41
+        }
+      ],
+      "emails": [
+        {
+          "type": "apresiasi",
+          "to": "b001@example.test",
+          "nama": "Batas 1",
+          "periode": "ini"
+        },
+        {
+          "type": "apresiasi",
+          "to": "b002@example.test",
+          "nama": "Batas 2",
+          "periode": "ini"
+        },
+        {
+          "type": "apresiasi",
+          "to": "b003@example.test",
+          "nama": "Batas 3",
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "b005@example.test",
+          "nama": "Batas 5",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "b006@example.test",
+          "nama": "Batas 6",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "b007@example.test",
+          "nama": "Batas 7",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "b008@example.test",
+          "nama": "Batas 8",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "b009@example.test",
+          "nama": "Batas 9",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "apresiasi",
+          "to": "d001@example.test",
+          "nama": "Kembar A",
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r001@example.test",
+          "nama": "Acak 1",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r002@example.test",
+          "nama": "Acak 2",
+          "kriteria_lemah": [
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r003@example.test",
+          "nama": "Acak 3",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r004@example.test",
+          "nama": "Acak 4",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r005@example.test",
+          "nama": "Acak 5",
+          "kriteria_lemah": [
+            "IPK"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r006@example.test",
+          "nama": "Acak 6",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "apresiasi",
+          "to": "r008@example.test",
+          "nama": "Acak 8",
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r009@example.test",
+          "nama": "Acak 9",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r010@example.test",
+          "nama": "Acak 10",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "apresiasi",
+          "to": "r011@example.test",
+          "nama": "Acak 11",
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r012@example.test",
+          "nama": "Acak 12",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r013@example.test",
+          "nama": "Acak 13",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r015@example.test",
+          "nama": "Acak 15",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "apresiasi",
+          "to": "r016@example.test",
+          "nama": "Acak 16",
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r017@example.test",
+          "nama": "Acak 17",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r018@example.test",
+          "nama": "Acak 18",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r019@example.test",
+          "nama": "Acak 19",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r020@example.test",
+          "nama": "Acak 20",
+          "kriteria_lemah": [
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r022@example.test",
+          "nama": "Acak 22",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r023@example.test",
+          "nama": "Acak 23",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r024@example.test",
+          "nama": "Acak 24",
+          "kriteria_lemah": [
+            "IPK"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r025@example.test",
+          "nama": "Acak 25",
+          "kriteria_lemah": [
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r026@example.test",
+          "nama": "Acak 26",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r027@example.test",
+          "nama": "Acak 27",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r029@example.test",
+          "nama": "Acak 29",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        },
+        {
+          "type": "peringatan",
+          "to": "r030@example.test",
+          "nama": "Acak 30",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "ini"
+        }
+      ],
+      "admin_notified": []
+    },
+    "terjadwal": {
+      "hasil": [
+        {
+          "npm": "B001",
+          "nama": "Batas 1",
+          "skor_akhir_saw": 1.0,
+          "skor_akhir_standar": 1.0,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 1,
+          "ranking_standar": 1
+        },
+        {
+          "npm": "B002",
+          "nama": "Batas 2",
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 2,
+          "ranking_standar": 2
+        },
+        {
+          "npm": "D001",
+          "nama": "Kembar A",
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 3,
+          "ranking_standar": 3
+        },
+        {
+          "npm": "D002",
+          "nama": "Kembar B",
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 4,
+          "ranking_standar": 4
+        },
+        {
+          "npm": "R016",
+          "nama": "Acak 16",
+          "skor_akhir_saw": 0.8,
+          "skor_akhir_standar": 0.8,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 5,
+          "ranking_standar": 5
+        },
+        {
+          "npm": "B003",
+          "nama": "Batas 3",
+          "skor_akhir_saw": 0.75,
+          "skor_akhir_standar": 0.75,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 6,
+          "ranking_standar": 6
+        },
+        {
+          "npm": "R008",
+          "nama": "Acak 8",
+          "skor_akhir_saw": 0.75,
+          "skor_akhir_standar": 0.75,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 7,
+          "ranking_standar": 7
+        },
+        {
+          "npm": "R011",
+          "nama": "Acak 11",
+          "skor_akhir_saw": 0.75,
+          "skor_akhir_standar": 0.75,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 8,
+          "ranking_standar": 8
+        },
+        {
+          "npm": "R004",
+          "nama": "Acak 4",
+          "skor_akhir_saw": 0.68,
+          "skor_akhir_standar": 0.68,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 9,
+          "ranking_standar": 9
+        },
+        {
+          "npm": "R002",
+          "nama": "Acak 2",
+          "skor_akhir_saw": 0.64,
+          "skor_akhir_standar": 0.64,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 10,
+          "ranking_standar": 10
+        },
+        {
+          "npm": "R020",
+          "nama": "Acak 20",
+          "skor_akhir_saw": 0.64,
+          "skor_akhir_standar": 0.64,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 11,
+          "ranking_standar": 11
+        },
+        {
+          "npm": "R025",
+          "nama": "Acak 25",
+          "skor_akhir_saw": 0.64,
+          "skor_akhir_standar": 0.64,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 12,
+          "ranking_standar": 12
+        },
+        {
+          "npm": "R012",
+          "nama": "Acak 12",
+          "skor_akhir_saw": 0.63,
+          "skor_akhir_standar": 0.63,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 13,
+          "ranking_standar": 13
+        },
+        {
+          "npm": "R005",
+          "nama": "Acak 5",
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 14,
+          "ranking_standar": 14
+        },
+        {
+          "npm": "R024",
+          "nama": "Acak 24",
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 15,
+          "ranking_standar": 15
+        },
+        {
+          "npm": "R028",
+          "nama": "Acak 28",
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 16,
+          "ranking_standar": 16
+        },
+        {
+          "npm": "B004",
+          "nama": "Batas 4",
+          "skor_akhir_saw": 0.55,
+          "skor_akhir_standar": 0.55,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 17,
+          "ranking_standar": 17
+        },
+        {
+          "npm": "R023",
+          "nama": "Acak 23",
+          "skor_akhir_saw": 0.52,
+          "skor_akhir_standar": 0.52,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 18,
+          "ranking_standar": 18
+        },
+        {
+          "npm": "R021",
+          "nama": "Acak 21",
+          "skor_akhir_saw": 0.51,
+          "skor_akhir_standar": 0.51,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 19,
+          "ranking_standar": 19
+        },
+        {
+          "npm": "R022",
+          "nama": "Acak 22",
+          "skor_akhir_saw": 0.51,
+          "skor_akhir_standar": 0.51,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 20,
+          "ranking_standar": 20
+        },
+        {
+          "npm": "B005",
+          "nama": "Batas 5",
+          "skor_akhir_saw": 0.5,
+          "skor_akhir_standar": 0.5,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 21,
+          "ranking_standar": 21
+        },
+        {
+          "npm": "B006",
+          "nama": "Batas 6",
+          "skor_akhir_saw": 0.5,
+          "skor_akhir_standar": 0.5,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 22,
+          "ranking_standar": 22
+        },
+        {
+          "npm": "R018",
+          "nama": "Acak 18",
+          "skor_akhir_saw": 0.5,
+          "skor_akhir_standar": 0.5,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 23,
+          "ranking_standar": 23
+        },
+        {
+          "npm": "R014",
+          "nama": "Acak 14",
+          "skor_akhir_saw": 0.49,
+          "skor_akhir_standar": 0.49,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 24,
+          "ranking_standar": 24
+        },
+        {
+          "npm": "R015",
+          "nama": "Acak 15",
+          "skor_akhir_saw": 0.49,
+          "skor_akhir_standar": 0.49,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 25,
+          "ranking_standar": 25
+        },
+        {
+          "npm": "B007",
+          "nama": "Batas 7",
+          "skor_akhir_saw": 0.45,
+          "skor_akhir_standar": 0.45,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 26,
+          "ranking_standar": 26
+        },
+        {
+          "npm": "R027",
+          "nama": "Acak 27",
+          "skor_akhir_saw": 0.45,
+          "skor_akhir_standar": 0.45,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 27,
+          "ranking_standar": 27
+        },
+        {
+          "npm": "R010",
+          "nama": "Acak 10",
+          "skor_akhir_saw": 0.42,
+          "skor_akhir_standar": 0.42,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 28,
+          "ranking_standar": 28
+        },
+        {
+          "npm": "R019",
+          "nama": "Acak 19",
+          "skor_akhir_saw": 0.42,
+          "skor_akhir_standar": 0.42,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 29,
+          "ranking_standar": 29
+        },
+        {
+          "npm": "R030",
+          "nama": "Acak 30",
+          "skor_akhir_saw": 0.42,
+          "skor_akhir_standar": 0.42,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 30,
+          "ranking_standar": 30
+        },
+        {
+          "npm": "R001",
+          "nama": "Acak 1",
+          "skor_akhir_saw": 0.37,
+          "skor_akhir_standar": 0.37,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 31,
+          "ranking_standar": 31
+        },
+        {
+          "npm": "R026",
+          "nama": "Acak 26",
+          "skor_akhir_saw": 0.37,
+          "skor_akhir_standar": 0.37,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 32,
+          "ranking_standar": 32
+        },
+        {
+          "npm": "R029",
+          "nama": "Acak 29",
+          "skor_akhir_saw": 0.37,
+          "skor_akhir_standar": 0.37,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 33,
+          "ranking_standar": 33
+        },
+        {
+          "npm": "B008",
+          "nama": "Batas 8",
+          "skor_akhir_saw": 0.35,
+          "skor_akhir_standar": 0.35,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 34,
+          "ranking_standar": 34
+        },
+        {
+          "npm": "B009",
+          "nama": "Batas 9",
+          "skor_akhir_saw": 0.35,
+          "skor_akhir_standar": 0.35,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 35,
+          "ranking_standar": 35
+        },
+        {
+          "npm": "R009",
+          "nama": "Acak 9",
+          "skor_akhir_saw": 0.35,
+          "skor_akhir_standar": 0.35,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 36,
+          "ranking_standar": 36
+        },
+        {
+          "npm": "R006",
+          "nama": "Acak 6",
+          "skor_akhir_saw": 0.32,
+          "skor_akhir_standar": 0.32,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 37,
+          "ranking_standar": 37
+        },
+        {
+          "npm": "R013",
+          "nama": "Acak 13",
+          "skor_akhir_saw": 0.32,
+          "skor_akhir_standar": 0.32,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 38,
+          "ranking_standar": 38
+        },
+        {
+          "npm": "R003",
+          "nama": "Acak 3",
+          "skor_akhir_saw": 0.3,
+          "skor_akhir_standar": 0.3,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 39,
+          "ranking_standar": 39
+        },
+        {
+          "npm": "R017",
+          "nama": "Acak 17",
+          "skor_akhir_saw": 0.27,
+          "skor_akhir_standar": 0.27,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 40,
+          "ranking_standar": 40
+        },
+        {
+          "npm": "R007",
+          "nama": "Acak 7",
+          "skor_akhir_saw": 0.2,
+          "skor_akhir_standar": 0.2,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 41,
+          "ranking_standar": 41
+        }
+      ],
+      "emails": [
+        {
+          "type": "apresiasi",
+          "to": "b001@example.test",
+          "nama": "Batas 1",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "apresiasi",
+          "to": "b002@example.test",
+          "nama": "Batas 2",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "apresiasi",
+          "to": "b003@example.test",
+          "nama": "Batas 3",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "b005@example.test",
+          "nama": "Batas 5",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "b006@example.test",
+          "nama": "Batas 6",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "b007@example.test",
+          "nama": "Batas 7",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "b008@example.test",
+          "nama": "Batas 8",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "b009@example.test",
+          "nama": "Batas 9",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "apresiasi",
+          "to": "d001@example.test",
+          "nama": "Kembar A",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r001@example.test",
+          "nama": "Acak 1",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r002@example.test",
+          "nama": "Acak 2",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r003@example.test",
+          "nama": "Acak 3",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r004@example.test",
+          "nama": "Acak 4",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r005@example.test",
+          "nama": "Acak 5",
+          "kriteria_lemah": [
+            "IPK"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r006@example.test",
+          "nama": "Acak 6",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "apresiasi",
+          "to": "r008@example.test",
+          "nama": "Acak 8",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r009@example.test",
+          "nama": "Acak 9",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r010@example.test",
+          "nama": "Acak 10",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "apresiasi",
+          "to": "r011@example.test",
+          "nama": "Acak 11",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r012@example.test",
+          "nama": "Acak 12",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r013@example.test",
+          "nama": "Acak 13",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r015@example.test",
+          "nama": "Acak 15",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "apresiasi",
+          "to": "r016@example.test",
+          "nama": "Acak 16",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r017@example.test",
+          "nama": "Acak 17",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r018@example.test",
+          "nama": "Acak 18",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r019@example.test",
+          "nama": "Acak 19",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r020@example.test",
+          "nama": "Acak 20",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r022@example.test",
+          "nama": "Acak 22",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r023@example.test",
+          "nama": "Acak 23",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r024@example.test",
+          "nama": "Acak 24",
+          "kriteria_lemah": [
+            "IPK"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r025@example.test",
+          "nama": "Acak 25",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r026@example.test",
+          "nama": "Acak 26",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r027@example.test",
+          "nama": "Acak 27",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r029@example.test",
+          "nama": "Acak 29",
+          "kriteria_lemah": [
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "peringatan",
+          "to": "r030@example.test",
+          "nama": "Acak 30",
+          "kriteria_lemah": [
+            "IPK",
+            "Persentase Kehadiran"
+          ],
+          "periode": "Semester Genap 2025"
+        }
+      ],
+      "admin_notified": [
+        {
+          "to": "admin@example.test",
+          "periode": "Semester Genap 2025"
+        }
+      ]
+    }
+  }
+}

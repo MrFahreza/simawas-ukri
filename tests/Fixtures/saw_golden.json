@@ -139,6 +139,30 @@
         "keaktifan_organisasi": 3.0
       },
       {
+        "npm": "T001",
+        "nama": "Tepat 0.7 A",
+        "semester": 3,
+        "jabatan_struktur": 5,
+        "keterlibatan_program_kerja": 5,
+        "penilaian_kinerja": 5,
+        "keikutsertaan_lomba": 5,
+        "ipk": 2.5,
+        "persentase_kehadiran": 0.8,
+        "keaktifan_organisasi": 5.0
+      },
+      {
+        "npm": "T002",
+        "nama": "Tepat 0.7 B",
+        "semester": 3,
+        "jabatan_struktur": 1,
+        "keterlibatan_program_kerja": 1,
+        "penilaian_kinerja": 1,
+        "keikutsertaan_lomba": 1,
+        "ipk": 3.0,
+        "persentase_kehadiran": 0.9,
+        "keaktifan_organisasi": 1.0
+      },
+      {
         "npm": "R001",
         "nama": "Acak 1",
         "semester": 3,
@@ -537,6 +561,14 @@
         "email": "d001@example.test"
       },
       {
+        "npm": "T001",
+        "email": "t001@example.test"
+      },
+      {
+        "npm": "T002",
+        "email": "t002@example.test"
+      },
+      {
         "npm": "R001",
         "email": "r001@example.test"
       },
@@ -553,12 +585,12 @@
         "email": "r004@example.test"
       },
       {
-        "npm": "R005",
-        "email": "r005@example.test"
-      },
-      {
         "npm": "R006",
         "email": "r006@example.test"
+      },
+      {
+        "npm": "R007",
+        "email": "r007@example.test"
       },
       {
         "npm": "R008",
@@ -577,12 +609,12 @@
         "email": "r011@example.test"
       },
       {
-        "npm": "R012",
-        "email": "r012@example.test"
-      },
-      {
         "npm": "R013",
         "email": "r013@example.test"
+      },
+      {
+        "npm": "R014",
+        "email": "r014@example.test"
       },
       {
         "npm": "R015",
@@ -601,12 +633,12 @@
         "email": "r018@example.test"
       },
       {
-        "npm": "R019",
-        "email": "r019@example.test"
-      },
-      {
         "npm": "R020",
         "email": "r020@example.test"
+      },
+      {
+        "npm": "R021",
+        "email": "r021@example.test"
       },
       {
         "npm": "R022",
@@ -625,12 +657,12 @@
         "email": "r025@example.test"
       },
       {
-        "npm": "R026",
-        "email": "r026@example.test"
-      },
-      {
         "npm": "R027",
         "email": "r027@example.test"
+      },
+      {
+        "npm": "R028",
+        "email": "r028@example.test"
       },
       {
         "npm": "R029",
@@ -742,6 +774,30 @@
           "ranking_standar": 8
         },
         {
+          "npm": "T001",
+          "nama": "Tepat 0.7 A",
+          "c1_normalized": 1.0,
+          "c2_normalized": 0.6,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.7,
+          "skor_akhir_standar": 0.7,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 9,
+          "ranking_standar": 9
+        },
+        {
+          "npm": "T002",
+          "nama": "Tepat 0.7 B",
+          "c1_normalized": 0.4,
+          "c2_normalized": 0.8,
+          "c3_normalized": 0.8,
+          "skor_akhir_saw": 0.7,
+          "skor_akhir_standar": 0.7,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 10,
+          "ranking_standar": 10
+        },
+        {
           "npm": "R004",
           "nama": "Acak 4",
           "c1_normalized": 0.6,
@@ -750,8 +806,8 @@
           "skor_akhir_saw": 0.68,
           "skor_akhir_standar": 0.68,
           "status": "Perlu Peringatan",
-          "ranking_saw": 9,
-          "ranking_standar": 9
+          "ranking_saw": 11,
+          "ranking_standar": 11
         },
         {
           "npm": "R002",
@@ -762,8 +818,8 @@
           "skor_akhir_saw": 0.64,
           "skor_akhir_standar": 0.64,
           "status": "Perlu Peringatan",
-          "ranking_saw": 10,
-          "ranking_standar": 10
+          "ranking_saw": 12,
+          "ranking_standar": 12
         },
         {
           "npm": "R020",
@@ -774,8 +830,8 @@
           "skor_akhir_saw": 0.64,
           "skor_akhir_standar": 0.64,
           "status": "Perlu Peringatan",
-          "ranking_saw": 11,
-          "ranking_standar": 11
+          "ranking_saw": 13,
+          "ranking_standar": 13
         },
         {
           "npm": "R025",
@@ -786,8 +842,8 @@
           "skor_akhir_saw": 0.64,
           "skor_akhir_standar": 0.64,
           "status": "Perlu Peringatan",
-          "ranking_saw": 12,
-          "ranking_standar": 12
+          "ranking_saw": 14,
+          "ranking_standar": 14
         },
         {
           "npm": "R012",
@@ -797,37 +853,13 @@
           "c3_normalized": 0.8,
           "skor_akhir_saw": 0.63,
           "skor_akhir_standar": 0.63,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 13,
-          "ranking_standar": 13
-        },
-        {
-          "npm": "R005",
-          "nama": "Acak 5",
-          "c1_normalized": 0.8,
-          "c2_normalized": 0.4,
-          "c3_normalized": 0.6,
-          "skor_akhir_saw": 0.58,
-          "skor_akhir_standar": 0.58,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 14,
-          "ranking_standar": 14
-        },
-        {
-          "npm": "R024",
-          "nama": "Acak 24",
-          "c1_normalized": 0.8,
-          "c2_normalized": 0.4,
-          "c3_normalized": 0.6,
-          "skor_akhir_saw": 0.58,
-          "skor_akhir_standar": 0.58,
-          "status": "Perlu Peringatan",
+          "status": "Standar Terpenuhi",
           "ranking_saw": 15,
           "ranking_standar": 15
         },
         {
-          "npm": "R028",
-          "nama": "Acak 28",
+          "npm": "R005",
+          "nama": "Acak 5",
           "c1_normalized": 0.8,
           "c2_normalized": 0.4,
           "c3_normalized": 0.6,
@@ -838,6 +870,30 @@
           "ranking_standar": 16
         },
         {
+          "npm": "R024",
+          "nama": "Acak 24",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 17,
+          "ranking_standar": 17
+        },
+        {
+          "npm": "R028",
+          "nama": "Acak 28",
+          "c1_normalized": 0.8,
+          "c2_normalized": 0.4,
+          "c3_normalized": 0.6,
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 18,
+          "ranking_standar": 18
+        },
+        {
           "npm": "B004",
           "nama": "Batas 4",
           "c1_normalized": 0.4,
@@ -846,8 +902,8 @@
           "skor_akhir_saw": 0.55,
           "skor_akhir_standar": 0.55,
           "status": "Standar Terpenuhi",
-          "ranking_saw": 17,
-          "ranking_standar": 17
+          "ranking_saw": 19,
+          "ranking_standar": 19
         },
         {
           "npm": "R023",
@@ -858,8 +914,8 @@
           "skor_akhir_saw": 0.52,
           "skor_akhir_standar": 0.52,
           "status": "Perlu Peringatan",
-          "ranking_saw": 18,
-          "ranking_standar": 18
+          "ranking_saw": 20,
+          "ranking_standar": 20
         },
         {
           "npm": "R021",
@@ -869,9 +925,9 @@
           "c3_normalized": 0.2,
           "skor_akhir_saw": 0.51,
           "skor_akhir_standar": 0.51,
-          "status": "Standar Terpenuhi",
-          "ranking_saw": 19,
-          "ranking_standar": 19
+          "status": "Perlu Peringatan",
+          "ranking_saw": 21,
+          "ranking_standar": 21
         },
         {
           "npm": "R022",
@@ -882,8 +938,8 @@
           "skor_akhir_saw": 0.51,
           "skor_akhir_standar": 0.51,
           "status": "Perlu Peringatan",
-          "ranking_saw": 20,
-          "ranking_standar": 20
+          "ranking_saw": 22,
+          "ranking_standar": 22
         },
         {
           "npm": "B005",
@@ -894,8 +950,8 @@
           "skor_akhir_saw": 0.5,
           "skor_akhir_standar": 0.5,
           "status": "Perlu Peringatan",
-          "ranking_saw": 21,
-          "ranking_standar": 21
+          "ranking_saw": 23,
+          "ranking_standar": 23
         },
         {
           "npm": "B006",
@@ -906,8 +962,8 @@
           "skor_akhir_saw": 0.5,
           "skor_akhir_standar": 0.5,
           "status": "Perlu Peringatan",
-          "ranking_saw": 22,
-          "ranking_standar": 22
+          "ranking_saw": 24,
+          "ranking_standar": 24
         },
         {
           "npm": "R018",
@@ -918,8 +974,8 @@
           "skor_akhir_saw": 0.5,
           "skor_akhir_standar": 0.5,
           "status": "Perlu Peringatan",
-          "ranking_saw": 23,
-          "ranking_standar": 23
+          "ranking_saw": 25,
+          "ranking_standar": 25
         },
         {
           "npm": "R014",
@@ -929,9 +985,9 @@
           "c3_normalized": 0.2,
           "skor_akhir_saw": 0.49,
           "skor_akhir_standar": 0.49,
-          "status": "Standar Terpenuhi",
-          "ranking_saw": 24,
-          "ranking_standar": 24
+          "status": "Perlu Peringatan",
+          "ranking_saw": 26,
+          "ranking_standar": 26
         },
         {
           "npm": "R015",
@@ -942,8 +998,8 @@
           "skor_akhir_saw": 0.49,
           "skor_akhir_standar": 0.49,
           "status": "Perlu Peringatan",
-          "ranking_saw": 25,
-          "ranking_standar": 25
+          "ranking_saw": 27,
+          "ranking_standar": 27
         },
         {
           "npm": "B007",
@@ -954,8 +1010,8 @@
           "skor_akhir_saw": 0.45,
           "skor_akhir_standar": 0.45,
           "status": "Perlu Peringatan",
-          "ranking_saw": 26,
-          "ranking_standar": 26
+          "ranking_saw": 28,
+          "ranking_standar": 28
         },
         {
           "npm": "R027",
@@ -966,8 +1022,8 @@
           "skor_akhir_saw": 0.45,
           "skor_akhir_standar": 0.45,
           "status": "Perlu Peringatan",
-          "ranking_saw": 27,
-          "ranking_standar": 27
+          "ranking_saw": 29,
+          "ranking_standar": 29
         },
         {
           "npm": "R010",
@@ -978,8 +1034,8 @@
           "skor_akhir_saw": 0.42,
           "skor_akhir_standar": 0.42,
           "status": "Perlu Peringatan",
-          "ranking_saw": 28,
-          "ranking_standar": 28
+          "ranking_saw": 30,
+          "ranking_standar": 30
         },
         {
           "npm": "R019",
@@ -989,9 +1045,9 @@
           "c3_normalized": 0.2,
           "skor_akhir_saw": 0.42,
           "skor_akhir_standar": 0.42,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 29,
-          "ranking_standar": 29
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 31,
+          "ranking_standar": 31
         },
         {
           "npm": "R030",
@@ -1002,8 +1058,8 @@
           "skor_akhir_saw": 0.42,
           "skor_akhir_standar": 0.42,
           "status": "Perlu Peringatan",
-          "ranking_saw": 30,
-          "ranking_standar": 30
+          "ranking_saw": 32,
+          "ranking_standar": 32
         },
         {
           "npm": "R001",
@@ -1014,8 +1070,8 @@
           "skor_akhir_saw": 0.37,
           "skor_akhir_standar": 0.37,
           "status": "Perlu Peringatan",
-          "ranking_saw": 31,
-          "ranking_standar": 31
+          "ranking_saw": 33,
+          "ranking_standar": 33
         },
         {
           "npm": "R026",
@@ -1025,9 +1081,9 @@
           "c3_normalized": 0.2,
           "skor_akhir_saw": 0.37,
           "skor_akhir_standar": 0.37,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 32,
-          "ranking_standar": 32
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 34,
+          "ranking_standar": 34
         },
         {
           "npm": "R029",
@@ -1038,8 +1094,8 @@
           "skor_akhir_saw": 0.37,
           "skor_akhir_standar": 0.37,
           "status": "Perlu Peringatan",
-          "ranking_saw": 33,
-          "ranking_standar": 33
+          "ranking_saw": 35,
+          "ranking_standar": 35
         },
         {
           "npm": "B008",
@@ -1050,8 +1106,8 @@
           "skor_akhir_saw": 0.35,
           "skor_akhir_standar": 0.35,
           "status": "Perlu Peringatan",
-          "ranking_saw": 34,
-          "ranking_standar": 34
+          "ranking_saw": 36,
+          "ranking_standar": 36
         },
         {
           "npm": "B009",
@@ -1062,8 +1118,8 @@
           "skor_akhir_saw": 0.35,
           "skor_akhir_standar": 0.35,
           "status": "Perlu Peringatan",
-          "ranking_saw": 35,
-          "ranking_standar": 35
+          "ranking_saw": 37,
+          "ranking_standar": 37
         },
         {
           "npm": "R009",
@@ -1074,8 +1130,8 @@
           "skor_akhir_saw": 0.35,
           "skor_akhir_standar": 0.35,
           "status": "Perlu Peringatan",
-          "ranking_saw": 36,
-          "ranking_standar": 36
+          "ranking_saw": 38,
+          "ranking_standar": 38
         },
         {
           "npm": "R006",
@@ -1086,8 +1142,8 @@
           "skor_akhir_saw": 0.32,
           "skor_akhir_standar": 0.32,
           "status": "Perlu Peringatan",
-          "ranking_saw": 37,
-          "ranking_standar": 37
+          "ranking_saw": 39,
+          "ranking_standar": 39
         },
         {
           "npm": "R013",
@@ -1098,8 +1154,8 @@
           "skor_akhir_saw": 0.32,
           "skor_akhir_standar": 0.32,
           "status": "Perlu Peringatan",
-          "ranking_saw": 38,
-          "ranking_standar": 38
+          "ranking_saw": 40,
+          "ranking_standar": 40
         },
         {
           "npm": "R003",
@@ -1110,8 +1166,8 @@
           "skor_akhir_saw": 0.3,
           "skor_akhir_standar": 0.3,
           "status": "Perlu Peringatan",
-          "ranking_saw": 39,
-          "ranking_standar": 39
+          "ranking_saw": 41,
+          "ranking_standar": 41
         },
         {
           "npm": "R017",
@@ -1122,8 +1178,8 @@
           "skor_akhir_saw": 0.27,
           "skor_akhir_standar": 0.27,
           "status": "Perlu Peringatan",
-          "ranking_saw": 40,
-          "ranking_standar": 40
+          "ranking_saw": 42,
+          "ranking_standar": 42
         },
         {
           "npm": "R007",
@@ -1133,9 +1189,9 @@
           "c3_normalized": 0.2,
           "skor_akhir_saw": 0.2,
           "skor_akhir_standar": 0.2,
-          "status": "Standar Terpenuhi",
-          "ranking_saw": 41,
-          "ranking_standar": 41
+          "status": "Perlu Peringatan",
+          "ranking_saw": 43,
+          "ranking_standar": 43
         }
       ],
       "emails": [
@@ -1215,6 +1271,18 @@
           "periode": "ini"
         },
         {
+          "type": "apresiasi",
+          "to": "t001@example.test",
+          "nama": "Tepat 0.7 A",
+          "periode": "ini"
+        },
+        {
+          "type": "apresiasi",
+          "to": "t002@example.test",
+          "nama": "Tepat 0.7 B",
+          "periode": "ini"
+        },
+        {
           "type": "peringatan",
           "to": "r001@example.test",
           "nama": "Acak 1",
@@ -1257,17 +1325,19 @@
         },
         {
           "type": "peringatan",
-          "to": "r005@example.test",
-          "nama": "Acak 5",
+          "to": "r006@example.test",
+          "nama": "Acak 6",
           "kriteria_lemah": [
-            "IPK"
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
           ],
           "periode": "ini"
         },
         {
           "type": "peringatan",
-          "to": "r006@example.test",
-          "nama": "Acak 6",
+          "to": "r007@example.test",
+          "nama": "Acak 7",
           "kriteria_lemah": [
             "Keaktifan Organisasi",
             "IPK",
@@ -1309,20 +1379,20 @@
         },
         {
           "type": "peringatan",
-          "to": "r012@example.test",
-          "nama": "Acak 12",
+          "to": "r013@example.test",
+          "nama": "Acak 13",
           "kriteria_lemah": [
             "Keaktifan Organisasi",
-            "IPK"
+            "IPK",
+            "Persentase Kehadiran"
           ],
           "periode": "ini"
         },
         {
           "type": "peringatan",
-          "to": "r013@example.test",
-          "nama": "Acak 13",
+          "to": "r014@example.test",
+          "nama": "Acak 14",
           "kriteria_lemah": [
-            "Keaktifan Organisasi",
             "IPK",
             "Persentase Kehadiran"
           ],
@@ -1367,19 +1437,19 @@
         },
         {
           "type": "peringatan",
-          "to": "r019@example.test",
-          "nama": "Acak 19",
+          "to": "r020@example.test",
+          "nama": "Acak 20",
           "kriteria_lemah": [
-            "IPK",
             "Persentase Kehadiran"
           ],
           "periode": "ini"
         },
         {
           "type": "peringatan",
-          "to": "r020@example.test",
-          "nama": "Acak 20",
+          "to": "r021@example.test",
+          "nama": "Acak 21",
           "kriteria_lemah": [
+            "Keaktifan Organisasi",
             "Persentase Kehadiran"
           ],
           "periode": "ini"
@@ -1425,8 +1495,8 @@
         },
         {
           "type": "peringatan",
-          "to": "r026@example.test",
-          "nama": "Acak 26",
+          "to": "r027@example.test",
+          "nama": "Acak 27",
           "kriteria_lemah": [
             "Keaktifan Organisasi",
             "IPK",
@@ -1436,12 +1506,10 @@
         },
         {
           "type": "peringatan",
-          "to": "r027@example.test",
-          "nama": "Acak 27",
+          "to": "r028@example.test",
+          "nama": "Acak 28",
           "kriteria_lemah": [
-            "Keaktifan Organisasi",
-            "IPK",
-            "Persentase Kehadiran"
+            "IPK"
           ],
           "periode": "ini"
         },
@@ -1544,13 +1612,31 @@
           "ranking_standar": 8
         },
         {
+          "npm": "T001",
+          "nama": "Tepat 0.7 A",
+          "skor_akhir_saw": 0.7,
+          "skor_akhir_standar": 0.7,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 9,
+          "ranking_standar": 9
+        },
+        {
+          "npm": "T002",
+          "nama": "Tepat 0.7 B",
+          "skor_akhir_saw": 0.7,
+          "skor_akhir_standar": 0.7,
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 10,
+          "ranking_standar": 10
+        },
+        {
           "npm": "R004",
           "nama": "Acak 4",
           "skor_akhir_saw": 0.68,
           "skor_akhir_standar": 0.68,
           "status": "Perlu Peringatan",
-          "ranking_saw": 9,
-          "ranking_standar": 9
+          "ranking_saw": 11,
+          "ranking_standar": 11
         },
         {
           "npm": "R002",
@@ -1558,8 +1644,8 @@
           "skor_akhir_saw": 0.64,
           "skor_akhir_standar": 0.64,
           "status": "Perlu Peringatan",
-          "ranking_saw": 10,
-          "ranking_standar": 10
+          "ranking_saw": 12,
+          "ranking_standar": 12
         },
         {
           "npm": "R020",
@@ -1567,8 +1653,8 @@
           "skor_akhir_saw": 0.64,
           "skor_akhir_standar": 0.64,
           "status": "Perlu Peringatan",
-          "ranking_saw": 11,
-          "ranking_standar": 11
+          "ranking_saw": 13,
+          "ranking_standar": 13
         },
         {
           "npm": "R025",
@@ -1576,39 +1662,21 @@
           "skor_akhir_saw": 0.64,
           "skor_akhir_standar": 0.64,
           "status": "Perlu Peringatan",
-          "ranking_saw": 12,
-          "ranking_standar": 12
+          "ranking_saw": 14,
+          "ranking_standar": 14
         },
         {
           "npm": "R012",
           "nama": "Acak 12",
           "skor_akhir_saw": 0.63,
           "skor_akhir_standar": 0.63,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 13,
-          "ranking_standar": 13
-        },
-        {
-          "npm": "R005",
-          "nama": "Acak 5",
-          "skor_akhir_saw": 0.58,
-          "skor_akhir_standar": 0.58,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 14,
-          "ranking_standar": 14
-        },
-        {
-          "npm": "R024",
-          "nama": "Acak 24",
-          "skor_akhir_saw": 0.58,
-          "skor_akhir_standar": 0.58,
-          "status": "Perlu Peringatan",
+          "status": "Standar Terpenuhi",
           "ranking_saw": 15,
           "ranking_standar": 15
         },
         {
-          "npm": "R028",
-          "nama": "Acak 28",
+          "npm": "R005",
+          "nama": "Acak 5",
           "skor_akhir_saw": 0.58,
           "skor_akhir_standar": 0.58,
           "status": "Standar Terpenuhi",
@@ -1616,13 +1684,31 @@
           "ranking_standar": 16
         },
         {
+          "npm": "R024",
+          "nama": "Acak 24",
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 17,
+          "ranking_standar": 17
+        },
+        {
+          "npm": "R028",
+          "nama": "Acak 28",
+          "skor_akhir_saw": 0.58,
+          "skor_akhir_standar": 0.58,
+          "status": "Perlu Peringatan",
+          "ranking_saw": 18,
+          "ranking_standar": 18
+        },
+        {
           "npm": "B004",
           "nama": "Batas 4",
           "skor_akhir_saw": 0.55,
           "skor_akhir_standar": 0.55,
           "status": "Standar Terpenuhi",
-          "ranking_saw": 17,
-          "ranking_standar": 17
+          "ranking_saw": 19,
+          "ranking_standar": 19
         },
         {
           "npm": "R023",
@@ -1630,17 +1716,17 @@
           "skor_akhir_saw": 0.52,
           "skor_akhir_standar": 0.52,
           "status": "Perlu Peringatan",
-          "ranking_saw": 18,
-          "ranking_standar": 18
+          "ranking_saw": 20,
+          "ranking_standar": 20
         },
         {
           "npm": "R021",
           "nama": "Acak 21",
           "skor_akhir_saw": 0.51,
           "skor_akhir_standar": 0.51,
-          "status": "Standar Terpenuhi",
-          "ranking_saw": 19,
-          "ranking_standar": 19
+          "status": "Perlu Peringatan",
+          "ranking_saw": 21,
+          "ranking_standar": 21
         },
         {
           "npm": "R022",
@@ -1648,8 +1734,8 @@
           "skor_akhir_saw": 0.51,
           "skor_akhir_standar": 0.51,
           "status": "Perlu Peringatan",
-          "ranking_saw": 20,
-          "ranking_standar": 20
+          "ranking_saw": 22,
+          "ranking_standar": 22
         },
         {
           "npm": "B005",
@@ -1657,8 +1743,8 @@
           "skor_akhir_saw": 0.5,
           "skor_akhir_standar": 0.5,
           "status": "Perlu Peringatan",
-          "ranking_saw": 21,
-          "ranking_standar": 21
+          "ranking_saw": 23,
+          "ranking_standar": 23
         },
         {
           "npm": "B006",
@@ -1666,8 +1752,8 @@
           "skor_akhir_saw": 0.5,
           "skor_akhir_standar": 0.5,
           "status": "Perlu Peringatan",
-          "ranking_saw": 22,
-          "ranking_standar": 22
+          "ranking_saw": 24,
+          "ranking_standar": 24
         },
         {
           "npm": "R018",
@@ -1675,17 +1761,17 @@
           "skor_akhir_saw": 0.5,
           "skor_akhir_standar": 0.5,
           "status": "Perlu Peringatan",
-          "ranking_saw": 23,
-          "ranking_standar": 23
+          "ranking_saw": 25,
+          "ranking_standar": 25
         },
         {
           "npm": "R014",
           "nama": "Acak 14",
           "skor_akhir_saw": 0.49,
           "skor_akhir_standar": 0.49,
-          "status": "Standar Terpenuhi",
-          "ranking_saw": 24,
-          "ranking_standar": 24
+          "status": "Perlu Peringatan",
+          "ranking_saw": 26,
+          "ranking_standar": 26
         },
         {
           "npm": "R015",
@@ -1693,8 +1779,8 @@
           "skor_akhir_saw": 0.49,
           "skor_akhir_standar": 0.49,
           "status": "Perlu Peringatan",
-          "ranking_saw": 25,
-          "ranking_standar": 25
+          "ranking_saw": 27,
+          "ranking_standar": 27
         },
         {
           "npm": "B007",
@@ -1702,8 +1788,8 @@
           "skor_akhir_saw": 0.45,
           "skor_akhir_standar": 0.45,
           "status": "Perlu Peringatan",
-          "ranking_saw": 26,
-          "ranking_standar": 26
+          "ranking_saw": 28,
+          "ranking_standar": 28
         },
         {
           "npm": "R027",
@@ -1711,8 +1797,8 @@
           "skor_akhir_saw": 0.45,
           "skor_akhir_standar": 0.45,
           "status": "Perlu Peringatan",
-          "ranking_saw": 27,
-          "ranking_standar": 27
+          "ranking_saw": 29,
+          "ranking_standar": 29
         },
         {
           "npm": "R010",
@@ -1720,17 +1806,17 @@
           "skor_akhir_saw": 0.42,
           "skor_akhir_standar": 0.42,
           "status": "Perlu Peringatan",
-          "ranking_saw": 28,
-          "ranking_standar": 28
+          "ranking_saw": 30,
+          "ranking_standar": 30
         },
         {
           "npm": "R019",
           "nama": "Acak 19",
           "skor_akhir_saw": 0.42,
           "skor_akhir_standar": 0.42,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 29,
-          "ranking_standar": 29
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 31,
+          "ranking_standar": 31
         },
         {
           "npm": "R030",
@@ -1738,8 +1824,8 @@
           "skor_akhir_saw": 0.42,
           "skor_akhir_standar": 0.42,
           "status": "Perlu Peringatan",
-          "ranking_saw": 30,
-          "ranking_standar": 30
+          "ranking_saw": 32,
+          "ranking_standar": 32
         },
         {
           "npm": "R001",
@@ -1747,17 +1833,17 @@
           "skor_akhir_saw": 0.37,
           "skor_akhir_standar": 0.37,
           "status": "Perlu Peringatan",
-          "ranking_saw": 31,
-          "ranking_standar": 31
+          "ranking_saw": 33,
+          "ranking_standar": 33
         },
         {
           "npm": "R026",
           "nama": "Acak 26",
           "skor_akhir_saw": 0.37,
           "skor_akhir_standar": 0.37,
-          "status": "Perlu Peringatan",
-          "ranking_saw": 32,
-          "ranking_standar": 32
+          "status": "Standar Terpenuhi",
+          "ranking_saw": 34,
+          "ranking_standar": 34
         },
         {
           "npm": "R029",
@@ -1765,8 +1851,8 @@
           "skor_akhir_saw": 0.37,
           "skor_akhir_standar": 0.37,
           "status": "Perlu Peringatan",
-          "ranking_saw": 33,
-          "ranking_standar": 33
+          "ranking_saw": 35,
+          "ranking_standar": 35
         },
         {
           "npm": "B008",
@@ -1774,8 +1860,8 @@
           "skor_akhir_saw": 0.35,
           "skor_akhir_standar": 0.35,
           "status": "Perlu Peringatan",
-          "ranking_saw": 34,
-          "ranking_standar": 34
+          "ranking_saw": 36,
+          "ranking_standar": 36
         },
         {
           "npm": "B009",
@@ -1783,8 +1869,8 @@
           "skor_akhir_saw": 0.35,
           "skor_akhir_standar": 0.35,
           "status": "Perlu Peringatan",
-          "ranking_saw": 35,
-          "ranking_standar": 35
+          "ranking_saw": 37,
+          "ranking_standar": 37
         },
         {
           "npm": "R009",
@@ -1792,8 +1878,8 @@
           "skor_akhir_saw": 0.35,
           "skor_akhir_standar": 0.35,
           "status": "Perlu Peringatan",
-          "ranking_saw": 36,
-          "ranking_standar": 36
+          "ranking_saw": 38,
+          "ranking_standar": 38
         },
         {
           "npm": "R006",
@@ -1801,8 +1887,8 @@
           "skor_akhir_saw": 0.32,
           "skor_akhir_standar": 0.32,
           "status": "Perlu Peringatan",
-          "ranking_saw": 37,
-          "ranking_standar": 37
+          "ranking_saw": 39,
+          "ranking_standar": 39
         },
         {
           "npm": "R013",
@@ -1810,8 +1896,8 @@
           "skor_akhir_saw": 0.32,
           "skor_akhir_standar": 0.32,
           "status": "Perlu Peringatan",
-          "ranking_saw": 38,
-          "ranking_standar": 38
+          "ranking_saw": 40,
+          "ranking_standar": 40
         },
         {
           "npm": "R003",
@@ -1819,8 +1905,8 @@
           "skor_akhir_saw": 0.3,
           "skor_akhir_standar": 0.3,
           "status": "Perlu Peringatan",
-          "ranking_saw": 39,
-          "ranking_standar": 39
+          "ranking_saw": 41,
+          "ranking_standar": 41
         },
         {
           "npm": "R017",
@@ -1828,17 +1914,17 @@
           "skor_akhir_saw": 0.27,
           "skor_akhir_standar": 0.27,
           "status": "Perlu Peringatan",
-          "ranking_saw": 40,
-          "ranking_standar": 40
+          "ranking_saw": 42,
+          "ranking_standar": 42
         },
         {
           "npm": "R007",
           "nama": "Acak 7",
           "skor_akhir_saw": 0.2,
           "skor_akhir_standar": 0.2,
-          "status": "Standar Terpenuhi",
-          "ranking_saw": 41,
-          "ranking_standar": 41
+          "status": "Perlu Peringatan",
+          "ranking_saw": 43,
+          "ranking_standar": 43
         }
       ],
       "emails": [
@@ -1918,6 +2004,18 @@
           "periode": "Semester Genap 2025"
         },
         {
+          "type": "apresiasi",
+          "to": "t001@example.test",
+          "nama": "Tepat 0.7 A",
+          "periode": "Semester Genap 2025"
+        },
+        {
+          "type": "apresiasi",
+          "to": "t002@example.test",
+          "nama": "Tepat 0.7 B",
+          "periode": "Semester Genap 2025"
+        },
+        {
           "type": "peringatan",
           "to": "r001@example.test",
           "nama": "Acak 1",
@@ -1961,17 +2059,19 @@
         },
         {
           "type": "peringatan",
-          "to": "r005@example.test",
-          "nama": "Acak 5",
+          "to": "r006@example.test",
+          "nama": "Acak 6",
           "kriteria_lemah": [
-            "IPK"
+            "Keaktifan Organisasi",
+            "IPK",
+            "Persentase Kehadiran"
           ],
           "periode": "Semester Genap 2025"
         },
         {
           "type": "peringatan",
-          "to": "r006@example.test",
-          "nama": "Acak 6",
+          "to": "r007@example.test",
+          "nama": "Acak 7",
           "kriteria_lemah": [
             "Keaktifan Organisasi",
             "IPK",
@@ -2013,20 +2113,20 @@
         },
         {
           "type": "peringatan",
-          "to": "r012@example.test",
-          "nama": "Acak 12",
+          "to": "r013@example.test",
+          "nama": "Acak 13",
           "kriteria_lemah": [
             "Keaktifan Organisasi",
-            "IPK"
+            "IPK",
+            "Persentase Kehadiran"
           ],
           "periode": "Semester Genap 2025"
         },
         {
           "type": "peringatan",
-          "to": "r013@example.test",
-          "nama": "Acak 13",
+          "to": "r014@example.test",
+          "nama": "Acak 14",
           "kriteria_lemah": [
-            "Keaktifan Organisasi",
             "IPK",
             "Persentase Kehadiran"
           ],
@@ -2071,8 +2171,8 @@
         },
         {
           "type": "peringatan",
-          "to": "r019@example.test",
-          "nama": "Acak 19",
+          "to": "r020@example.test",
+          "nama": "Acak 20",
           "kriteria_lemah": [
             "IPK",
             "Persentase Kehadiran"
@@ -2081,9 +2181,10 @@
         },
         {
           "type": "peringatan",
-          "to": "r020@example.test",
-          "nama": "Acak 20",
+          "to": "r021@example.test",
+          "nama": "Acak 21",
           "kriteria_lemah": [
+            "Keaktifan Organisasi",
             "IPK",
             "Persentase Kehadiran"
           ],
@@ -2132,8 +2233,8 @@
         },
         {
           "type": "peringatan",
-          "to": "r026@example.test",
-          "nama": "Acak 26",
+          "to": "r027@example.test",
+          "nama": "Acak 27",
           "kriteria_lemah": [
             "Keaktifan Organisasi",
             "IPK",
@@ -2143,12 +2244,10 @@
         },
         {
           "type": "peringatan",
-          "to": "r027@example.test",
-          "nama": "Acak 27",
+          "to": "r028@example.test",
+          "nama": "Acak 28",
           "kriteria_lemah": [
-            "Keaktifan Organisasi",
-            "IPK",
-            "Persentase Kehadiran"
+            "IPK"
           ],
           "periode": "Semester Genap 2025"
         },

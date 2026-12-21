@@ -81,6 +81,8 @@ def build_input():
         rows.append(make_row(f"B{i + 1:03d}", f"Batas {i + 1}", *org_levels[i], ipks[i], hadir[i]))
     rows.append(make_row("D001", "Kembar A", 3, 3, 3, 3, 3.2, 90))
     rows.append(make_row("D002", "Kembar B", 3, 3, 3, 3, 3.2, 90))
+    rows.append(make_row("T001", "Tepat 0.7 A", 5, 5, 5, 5, 2.5, 80))
+    rows.append(make_row("T002", "Tepat 0.7 B", 1, 1, 1, 1, 3.0, 90))
 
     rng = random.Random(42)
     for i in range(30):

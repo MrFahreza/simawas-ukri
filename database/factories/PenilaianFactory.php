@@ -3,12 +3,8 @@
 namespace Database\Factories;
 
 use App\Models\Mahasiswa;
-use App\Models\Penilaian;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
-/**
- * @extends Factory<Penilaian>
- */
 class PenilaianFactory extends Factory
 {
     public function definition(): array

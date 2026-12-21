@@ -7,6 +7,7 @@ use App\Models\Mahasiswa;
 use App\Saw\JalurPerhitungan;
 use App\Saw\SawService;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Support\Collection;
 use PhpOffice\PhpSpreadsheet\Cell\Coordinate;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Alignment;
@@ -101,7 +102,7 @@ class HasilSawController extends Controller
         );
     }
 
-    private function daftarHasil()
+    private function daftarHasil(): Collection
     {
         return HasilPenilaian::with('mahasiswa')->orderBy('id')->get()->map(function (HasilPenilaian $h) {
             $baris = ['npm' => $h->mahasiswa->npm, 'nama' => $h->mahasiswa->nama];

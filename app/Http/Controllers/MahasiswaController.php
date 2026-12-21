@@ -38,6 +38,9 @@ class MahasiswaController extends Controller
         if (! $npm || ! $nama || ! $email || ! is_numeric($semester)) {
             return $this->api(400, 'NPM, nama, email, dan semester wajib diisi');
         }
+        if (! ctype_digit((string) $npm)) {
+            return $this->api(400, 'NPM harus berupa angka');
+        }
         if (Mahasiswa::where('npm', $npm)->exists()) {
             return $this->api(409, 'NPM sudah digunakan');
         }

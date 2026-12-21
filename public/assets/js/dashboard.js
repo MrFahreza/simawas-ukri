@@ -18,8 +18,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     : `<a class="action-btn disabled-btn" aria-disabled="true"><i class="fa-solid fa-check"></i> Aman</a>`;
 
                 row.innerHTML = `
-                    <td>${student.ranking_saw}</td>
-                    <td>${student.npm}</td>
+                    <td>${escapeHtml(student.ranking_saw)}</td>
+                    <td>${escapeHtml(student.npm)}</td>
                     <td>${escapeHtml(student.nama)}</td>
                     <td>${formattedScoreSaw}</td>
                     <td>${formattedScoreStandar}</td>

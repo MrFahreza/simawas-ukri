@@ -109,9 +109,6 @@ class SawService
         }
     }
 
-    /**
-     * @return array{0: int, 1: string} kode HTTP dan pesan
-     */
     public function kirimPeringatanTunggal(Mahasiswa $mahasiswa): array
     {
         $penilaian = $mahasiswa->penilaian;
@@ -156,9 +153,6 @@ class SawService
         }
     }
 
-    /**
-     * @return array<string, float>
-     */
     private function nilaiKriteria(Penilaian $penilaian): array
     {
         $nilai = [];
@@ -169,9 +163,6 @@ class SawService
         return $nilai;
     }
 
-    /**
-     * @return array{keaktifan_organisasi: float, ipk: float, persentase_kehadiran: float}
-     */
     private function ringkasan(Penilaian $penilaian): array
     {
         return [

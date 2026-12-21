@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
             allJadwalData = result.data || [];
             renderTable(allJadwalData);
         } catch (error) {
-            if(error.message !== 'Unauthorized') tableBody.innerHTML = `<tr><td colspan="6" style="text-align:center;">${error.message}</td></tr>`;
+            if(error.message !== 'Unauthorized') tableBody.innerHTML = `<tr><td colspan="6" style="text-align:center;">${escapeHtml(error.message)}</td></tr>`;
         }
     };
 

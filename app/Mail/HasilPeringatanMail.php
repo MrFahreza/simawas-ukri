@@ -13,10 +13,6 @@ class HasilPeringatanMail extends Mailable implements ShouldQueue
 {
     use Queueable, SerializesModels;
 
-    /**
-     * @param  list<string>  $kriteriaLemah
-     * @param  array{keaktifan_organisasi: float, ipk: float, persentase_kehadiran: float}  $penilaian
-     */
     public function __construct(
         public string $nama,
         public array $kriteriaLemah,

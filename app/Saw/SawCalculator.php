@@ -6,9 +6,6 @@ use App\Support\PyRound;
 
 final class SawCalculator
 {
-    /**
-     * @param  array<string, array{label: string, bobot: float, rating: list<array{0: float|int, 1: int}>}>  $kriteria
-     */
     public function __construct(
         private readonly array $kriteria,
         private readonly float $skalaMaksimum,
@@ -35,10 +32,6 @@ final class SawCalculator
         return $this->ratingMinimum;
     }
 
-    /**
-     * @param  list<array{id: int, nilai: array<string, float>}>  $alternatif
-     * @return list<array<string, mixed>> hasil dalam urutan masukan
-     */
     public function hitung(array $alternatif): array
     {
         $baris = [];
@@ -96,11 +89,6 @@ final class SawCalculator
         return $baris;
     }
 
-    /**
-     * @param  array<string, int>  $rating
-     * @param  array<string, int>  $ratingLemahMaksimum
-     * @return list<string>
-     */
     public function kriteriaLemah(array $rating, array $ratingLemahMaksimum): array
     {
         $lemah = [];

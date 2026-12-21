@@ -8,9 +8,6 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 
 final class TabelUnggahan
 {
-    /**
-     * @return array{kolom: list<string>, baris: list<array<string, string|null>>}
-     */
     public static function baca(UploadedFile $berkas): array
     {
         $ekstensi = strtolower(pathinfo($berkas->getClientOriginalName(), PATHINFO_EXTENSION));

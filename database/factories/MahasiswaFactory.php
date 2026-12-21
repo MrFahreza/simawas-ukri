@@ -3,12 +3,8 @@
 namespace Database\Factories;
 
 use App\Models\Kelompok;
-use App\Models\Mahasiswa;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
-/**
- * @extends Factory<Mahasiswa>
- */
 class MahasiswaFactory extends Factory
 {
     public function definition(): array

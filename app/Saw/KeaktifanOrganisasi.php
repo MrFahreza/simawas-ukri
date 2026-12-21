@@ -6,9 +6,6 @@ use App\Support\PyRound;
 
 final class KeaktifanOrganisasi
 {
-    /**
-     * @param  array<string, float|int|string|null>  $indikator
-     */
     public static function hitung(array $indikator): float
     {
         $skor = 0.0;

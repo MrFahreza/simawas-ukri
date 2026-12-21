@@ -41,15 +41,15 @@ document.addEventListener('DOMContentLoaded', () => {
         paginatedData.forEach(mhs => {
             const row = document.createElement('tr');
             row.innerHTML = `
-                <td>${mhs.npm}</td>
+                <td>${escapeHtml(mhs.npm)}</td>
                 <td>${escapeHtml(mhs.nama)}</td>
                 <td>${escapeHtml(mhs.email)}</td>
-                <td>${mhs.semester}</td>
+                <td>${escapeHtml(mhs.semester)}</td>
                 <td>${formatDateToWIB(mhs.created_at)}</td>
                 <td>${formatDateToWIB(mhs.updated_at)}</td>
                 <td>
-                    <a href="#" class="action-btn edit-btn" title="Edit" data-npm="${mhs.npm}"><i class="fa-solid fa-pencil"></i></a>
-                    <a href="#" class="action-btn delete-btn" title="Hapus" data-npm="${mhs.npm}"><i class="fa-solid fa-trash"></i></a>
+                    <a href="#" class="action-btn edit-btn" title="Edit" data-npm="${escapeHtml(mhs.npm)}"><i class="fa-solid fa-pencil"></i></a>
+                    <a href="#" class="action-btn delete-btn" title="Hapus" data-npm="${escapeHtml(mhs.npm)}"><i class="fa-solid fa-trash"></i></a>
                 </td>
             `;
             tableBody.appendChild(row);
@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch (error) {
             if (error.message !== 'Unauthorized') {
                 console.error(error);
-                tableBody.innerHTML = `<tr><td colspan="7" style="text-align:center;">${error.message}</td></tr>`;
+                tableBody.innerHTML = `<tr><td colspan="7" style="text-align:center;">${escapeHtml(error.message)}</td></tr>`;
             }
         }
     };

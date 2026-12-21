@@ -197,9 +197,6 @@ class PenilaianController extends Controller
         ]);
     }
 
-    /**
-     * @return array{0: array<string, float>, 1: ?string} nilai tervalidasi dan pesan galat
-     */
     private function validasi(array $masukan): array
     {
         $nilai = [];

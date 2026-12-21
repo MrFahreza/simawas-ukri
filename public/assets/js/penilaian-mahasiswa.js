@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
         paginatedData.forEach(p => {
             const row = document.createElement('tr');
             row.innerHTML = `
-                <td>${p.npm}</td>
+                <td>${escapeHtml(p.npm)}</td>
                 <td>${escapeHtml(p.nama)}</td>
                 <td>${p.keaktifan_organisasi.toFixed(2)}</td>
                 <td>${p.ipk.toFixed(2)}</td>
@@ -50,8 +50,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 <td>${formatDateToWIB(p.created_at)}</td>
                 <td>${formatDateToWIB(p.updated_at)}</td>
                 <td>
-                    <a href="#" class="action-btn edit-btn" title="Edit" data-npm="${p.npm}"><i class="fa-solid fa-pencil"></i></a>
-                    <a href="#" class="action-btn delete-btn" title="Hapus" data-npm="${p.npm}"><i class="fa-solid fa-trash"></i></a>
+                    <a href="#" class="action-btn edit-btn" title="Edit" data-npm="${escapeHtml(p.npm)}"><i class="fa-solid fa-pencil"></i></a>
+                    <a href="#" class="action-btn delete-btn" title="Hapus" data-npm="${escapeHtml(p.npm)}"><i class="fa-solid fa-trash"></i></a>
                 </td>
             `;
             tableBody.appendChild(row);
@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch (error) {
             if (error.message !== 'Unauthorized') {
                 console.error(error);
-                tableBody.innerHTML = `<tr><td colspan="8" style="text-align:center;">${error.message}</td></tr>`;
+                tableBody.innerHTML = `<tr><td colspan="8" style="text-align:center;">${escapeHtml(error.message)}</td></tr>`;
             }
         }
     };
@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const availableStudents = allMahasiswaList.filter(s => !existingNpms.includes(s.npm));
             if (availableStudents.length > 0) {
                 availableStudents.forEach(student => {
-                    npmSelect.appendChild(new Option(`${student.npm} - ${student.nama}`, student.npm));
+                    npmSelect.appendChild(new Option(`${escapeHtml(student.npm)} - ${student.nama}`, student.npm));
                 });
             } else {
                 npmSelect.innerHTML = '<option value="">Semua mahasiswa sudah dinilai.</option>';

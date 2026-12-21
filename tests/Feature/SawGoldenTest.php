@@ -76,9 +76,6 @@ class SawGoldenTest extends TestCase
         ]));
     }
 
-    /**
-     * @return array<string, array<string, mixed>>
-     */
     private function hasilTersimpan(): array
     {
         return HasilPenilaian::with('mahasiswa')->orderBy('id')->get()
@@ -86,9 +83,6 @@ class SawGoldenTest extends TestCase
             ->all();
     }
 
-    /**
-     * @dataProvider jalurProvider
-     */
     #[DataProvider('jalurProvider')]
     public function test_hasil_sama_dengan_sistem_lama(string $jalur): void
     {
@@ -119,9 +113,6 @@ class SawGoldenTest extends TestCase
         }
     }
 
-    /**
-     * @dataProvider jalurProvider
-     */
     #[DataProvider('jalurProvider')]
     public function test_email_sama_dengan_sistem_lama(string $jalur): void
     {

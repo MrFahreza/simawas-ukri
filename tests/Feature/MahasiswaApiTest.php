@@ -44,6 +44,13 @@ class MahasiswaApiTest extends TestCase
         $this->deleteJson('/mahasiswa/2021001')->assertStatus(404);
     }
 
+    public function test_npm_non_angka_ditolak(): void
+    {
+        $this->postJson('/mahasiswa', ['npm' => '<img src=x>', 'nama' => 'X', 'email' => 'x@example.test', 'semester' => 1])
+            ->assertStatus(400)->assertJson(['message' => 'NPM harus berupa angka']);
+        $this->assertSame(0, Mahasiswa::count());
+    }
+
     public function test_ubah_email_ke_email_mahasiswa_lain_ditolak(): void
     {
         Mahasiswa::factory()->create(['email' => 'a@example.test']);

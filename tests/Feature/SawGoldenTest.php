@@ -15,6 +15,7 @@ use App\Saw\JalurPerhitungan;
 use App\Saw\SawService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Mail;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 class SawGoldenTest extends TestCase
@@ -88,7 +89,7 @@ class SawGoldenTest extends TestCase
     /**
      * @dataProvider jalurProvider
      */
-    #[\PHPUnit\Framework\Attributes\DataProvider('jalurProvider')]
+    #[DataProvider('jalurProvider')]
     public function test_hasil_sama_dengan_sistem_lama(string $jalur): void
     {
         $this->jalankan($jalur);
@@ -121,7 +122,7 @@ class SawGoldenTest extends TestCase
     /**
      * @dataProvider jalurProvider
      */
-    #[\PHPUnit\Framework\Attributes\DataProvider('jalurProvider')]
+    #[DataProvider('jalurProvider')]
     public function test_email_sama_dengan_sistem_lama(string $jalur): void
     {
         $this->jalankan($jalur);

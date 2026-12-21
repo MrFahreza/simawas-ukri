@@ -28,6 +28,13 @@ return [
 
     'rating_minimum' => 1,
 
+    'bobot_keaktifan_organisasi' => [
+        'jabatan_struktur' => 0.2,
+        'keterlibatan_program_kerja' => 0.45,
+        'penilaian_kinerja' => 0.15,
+        'keikutsertaan_lomba' => 0.2,
+    ],
+
     'rating_lemah_maksimum' => [
         'manual' => ['c1' => 3, 'c2' => 3, 'c3' => 2],
         'terjadwal' => ['c1' => 3, 'c2' => 4, 'c3' => 2],

@@ -2,6 +2,8 @@
 
 namespace App\Saw;
 
+use App\Support\PyRound;
+
 final class SawCalculator
 {
     /**
@@ -62,12 +64,12 @@ final class SawCalculator
                 $standar = $item['rating'][$kunci] / $this->skalaMaksimum;
                 $skorSaw += $relatif * $definisi['bobot'];
                 $skorStandar += $standar * $definisi['bobot'];
-                $normalisasi[$kunci] = round($relatif, 3);
+                $normalisasi[$kunci] = PyRound::round($relatif, 3);
             }
             $item['normalisasi'] = $normalisasi;
             $item['skor_standar_mentah'] = $skorStandar;
-            $item['skor_saw'] = round($skorSaw, 4);
-            $item['skor_standar'] = round($skorStandar, 4);
+            $item['skor_saw'] = PyRound::round($skorSaw, 4);
+            $item['skor_standar'] = PyRound::round($skorStandar, 4);
         }
         unset($item);
 
